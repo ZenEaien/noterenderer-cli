@@ -1,0 +1,17 @@
+{
+  "name": "noterenderer",
+  "displayName": "NoteRenderer Studio",
+  "version": "1.1.0",
+  "description": "Create, edit, plot, preview, and launch NoteRenderer (.nrn) notebooks with LaTeX problems, function graphs, PDF imports, and dynamic 2D/3D geometry.",
+  "author": {
+    "name": "ZenEaien",
+    "url": "https://github.com/ZenEaien"
+  },
+  "homepage": "https://github.com/ZenEaien/noterenderer-cli",
+  "repository": "https://github.com/ZenEaien/noterenderer-cli",
+  "suggestedPrompts": [
+    "Create a NoteRenderer notebook with LaTeX problems and a function graph preview",
+    "Build a 3D pyramid geometry scene with right-angle markers and dashed hidden edges",
+    "Configure my default NoteRenderer library and CLI output directory"
+  ]
+}
